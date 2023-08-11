@@ -3,13 +3,14 @@
 ### Heading 3
 _This is italics_
 
-`This is a code block`
+This is a `vip.whatever` that could be used
 
 **This is bold**
 
-<span style="
-***
-color:blue">some *blue* text</span>.
-***
 
 ***
+
+
+
+
+kl;sjadfasdf 
