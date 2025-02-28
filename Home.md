@@ -1,4 +1,4 @@
-# Note: The wiki is still a work in progress and may not reflect the current state of the code base
+# Note: The wiki is still a work in progress and may not reflect the current state of the code
 
 Thermodynamic profiles are considered critical for a huge range of both operational and research objectives (Wulfmeyer et al. 2015).  In particular, there is a huge need for accurate high temporal resolution temperature and humidity profiles in the planetary boundary layer (PBL), where synoptic boundaries, mesoscale processes and circulations, the diurnal cycle, and much more can modulate these profiles.  These profiles are used for process-study research over a range of topics spanning mountain meteorology to turbulent mixing to moist cloud processes, are critically needed to evaluate numerical weather forecasts and serve as input via data assimilation to these models, and for a large number of downstream stakeholders such as the renewable energy community.  This massive need served as the motivating force behind the development of this algorithm.
 
